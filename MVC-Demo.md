@@ -9,4 +9,15 @@ A controller was then added to project. Code edited to append /helloWorld to the
 
 Code then altered to pass parameter information direct from the URL to the [controller]. 
 
-Passed parameters as route data as opposed to than them as query strings.
+Passed parameters as route data as opposed to query strings.
+
+When adding a view, using the shared view folder allows any added pages to have a uniform presentation to the end user without having to create a template for each. 
+
+The viewBag is a way to pass information from the controller to the view. 
+
+//3.3
+
+
+The DBContext<movie> (DBSet?) represents the movie database context which handles fetching, storing, and updating Movie class instances in a database. 
+
+Get/Set allows a program to access information stored withing a collection and also allows for information to be altered within said collection. 
