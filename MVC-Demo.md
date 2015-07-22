@@ -28,4 +28,17 @@ This wiki will keep track of my progress as I gain familiarity with .NET framewo
 5.3 - Format for connection strings: Add name.connectionString.dataSourceLocation. 
 
 
+8.1 "Search" functions as a get as opposed to a post as you do not want alterations to the data, only retrieve and view. 
+
+8.2 - The controller filters the movie results using Linq.queries and the Index method. 
+
+8.3 - The controller checks if the search string isNull or empty. If it is then it will return a view of all movies available. 
+
+9.1 - The "Seed" method helps to create the initial values in the database. 
+
+9.2 - It is important to ensure that only values that do not exist are added during migration and seeding so that no errors of redundancy will happen during the compiling of the program. 
+
+9.3 - 
+
+
 
